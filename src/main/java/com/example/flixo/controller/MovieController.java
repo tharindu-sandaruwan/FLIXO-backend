@@ -41,5 +41,15 @@ public class MovieController {
         return movieResponseDTOS;
     }
 
+    @PutMapping(value = "/movies/{movie-id}")
+    public void updateById(@PathVariable ("movie-id") long movieId , @RequestBody MovieRequestDTO movieRequestDTO){
+        movieService.updateById(movieId, movieRequestDTO);
+    }
+
+    @DeleteMapping(value = "/movies/{movie-id}")
+    public void deleteByid(@PathVariable ("movie-id") long movieId){
+        movieService.deleteById(movieId);
+    }
+
 
 }

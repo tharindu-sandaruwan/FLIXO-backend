@@ -12,4 +12,8 @@ public interface MovieService {
 
     List <Movie> findAll();
 
+    Movie updateById(Long id, MovieRequestDTO movieRequestDTO);
+
+    void deleteById(Long id);
+
 }
